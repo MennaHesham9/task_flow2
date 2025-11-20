@@ -1,0 +1,55 @@
+name: task_flow
+description: A beautiful task manager app with great UX and analytics
+
+# Prevent accidental publishing to pub.dev
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Icons
+  cupertino_icons: ^1.0.8
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Date & Time Formatting
+  intl: ^0.18.1
+  
+  # UUID Generation
+  uuid: ^4.2.2
+
+  # Charts (used in the app -> should be in dependencies)
+  fl_chart: ^0.67.0
+
+  #notifications
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets (currently none)
+  # assets:
+  #   - assets/images/
+
+  # Custom Fonts (currently none)
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf
+  #       - asset: fonts/CustomFont-Bold.ttf
+  #         weight: 700
